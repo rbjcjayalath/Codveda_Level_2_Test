@@ -1,0 +1,69 @@
+/* General Setup */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+body { background-color: #f9f6f2; color: #333; }
+
+/* Navbar */
+.navbar {
+    background: #3e2723;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.logo { color: #ffd700; font-size: 20px; font-weight: bold; }
+.nav-links { list-style: none; display: flex; gap: 20px; }
+.nav-links a { color: white; text-decoration: none; font-size: 14px; }
+.order-link { background: #ffd700; color: #3e2723 !important; padding: 5px 12px; border-radius: 4px; }
+
+/* Content Container */
+.container { padding: 40px 5%; max-width: 1200px; margin: auto; }
+.page-title { text-align: center; font-size: 30px; color: #3e2723; margin-bottom: 5px; }
+.subtitle { text-align: center; color: #8d6e63; margin-bottom: 40px; font-style: italic; }
+
+/* Grid System - 3 items per row */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* Card Style */
+.product-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+.product-card:hover { transform: translateY(-8px); }
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.product-info { padding: 20px; text-align: center; }
+.product-info h3 { font-size: 18px; color: #3e2723; margin-bottom: 5px; }
+.product-info p { font-size: 14px; color: #757575; margin-bottom: 15px; }
+
+/* Buy Button */
+.buy-btn {
+    display: block;
+    background: #3e2723;
+    color: #ffd700;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.buy-btn:hover { background: #5d4037; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+
+/* Responsive View */
+@media (max-width: 992px) { .product-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .product-grid { grid-template-columns: 1fr; } }

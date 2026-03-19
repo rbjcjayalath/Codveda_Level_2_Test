@@ -1,0 +1,71 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+body { background-color: #f9f6f2; color: #333; }
+
+/* Navbar Styles */
+.navbar {
+    background: #3e2723;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.logo { color: #ffd700; font-size: 20px; font-weight: bold; }
+.nav-links { list-style: none; display: flex; gap: 20px; }
+.nav-links a { color: white; text-decoration: none; font-size: 14px; }
+.order-link { background: #ffd700; color: #3e2723 !important; padding: 5px 12px; border-radius: 4px; }
+
+/* Container */
+.container { padding: 40px 5%; max-width: 1200px; margin: auto; }
+.page-title { text-align: center; font-size: 28px; color: #3e2723; margin-bottom: 10px; }
+.subtitle { text-align: center; color: #777; margin-bottom: 40px; }
+
+/* Product Grid - මෙතනින් තමයි පින්තූර 3ක් පේළියට හදන්නේ */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Column 3 ක් හදනවා */
+    gap: 25px; /* පින්තූර අතර ඉඩ */
+}
+
+/* Product Card */
+.product-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+.product-card:hover { transform: translateY(-5px); }
+
+.product-card img {
+    width: 100%;
+    height: 250px; /* පින්තූරයේ උස පාලනය කිරීම */
+    object-fit: cover; /* පින්තූරය ලස්සනට කොටුව ඇතුළේ පේන්න */
+}
+
+.product-info { padding: 15px; text-align: center; }
+.product-info h3 { font-size: 18px; margin-bottom: 15px; color: #5d4037; }
+
+/* Button */
+.buy-btn {
+    display: block;
+    background: #3e2723;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+.buy-btn:hover { background: #ffd700; color: #3e2723; }
+
+/* Responsive - ෆෝන් එකේදී එක පේළියකට එකක් එන ලෙස */
+@media (max-width: 900px) {
+    .product-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+    .product-grid { grid-template-columns: 1fr; }
+}

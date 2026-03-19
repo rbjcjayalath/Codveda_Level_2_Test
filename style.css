@@ -1,0 +1,187 @@
+/* පොදු මෝස්තර */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Background Section */
+.home-bg {
+    /* New Janadhi Furniture.jpeg පින්තූරය background එක ලෙස දාමු */
+    background: url('New Janadhi Furniture.jpeg') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    color: white;
+}
+
+/* Navbar මෝස්තර */
+.navbar {
+    background: #111; /* කළු පසුබිමක් */
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed; /* උඩටම සවි වෙන්න */
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+.logo {
+    color: #ffd700; /* Gold color */
+    font-size: 22px;
+    font-weight: 700;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 400;
+    transition: 0.3s;
+}
+.nav-links a:hover {
+    color: #ffd700;
+}
+.order-link {
+    background: #ffd700;
+    color: #3e2723 !important;
+    padding: 7px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* Hero Section (පින්තූරය මැද අකුරු) */
+.hero-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.4); /* පින්තූරය උඩ අඳුරු ස්ථරයක් */
+    text-align: center;
+    padding-top: 80px; /* Navbar එකට ඉඩ තැබීමට */
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    color: #ffd700;
+    margin-bottom: 15px;
+    font-weight: 700;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #f1f1f1;
+}
+
+.cta-btn {
+    background: #ffd700;
+    color: #3e2723;
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.cta-btn:hover {
+    background: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* --- Animation: Welcome Typing Effect --- */
+.welcome-text {
+    font-size: 1.8rem !important;
+    color: white !important;
+    font-weight: 600;
+    border-right: 2px solid white; /* Typing Cursor */
+    white-space: nowrap;
+    overflow: hidden;
+    margin: 0 auto;
+    letter-spacing: 1px;
+    display: inline-block;
+}
+
+/* Animation ක්‍රියාත්මක කරන පන්තිය */
+.anim-typewriter {
+  animation: typewriter 3s steps(40) 1s 1 normal both,
+             blinkCursor 800ms steps(40) infinite normal;
+}
+
+@keyframes typewriter {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blinkCursor {
+  from { border-right-color: white; }
+  to { border-right-color: transparent; }
+}
+
+/* --- Footer Section මෝස්තර --- */
+.main-footer {
+    background-color: #222; /* තද කළු-අළු පසුබිමක් */
+    color: #ccc;
+    padding: 60px 5% 30px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-box h3 {
+    color: #ffd700;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.footer-box h3::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 2px;
+    background-color: #ffd700;
+}
+
+.footer-box p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.footer-box .map-link {
+    color: #ffd700;
+    text-decoration: none;
+    font-weight: bold;
+}
+.footer-box .map-link:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 50px;
+    border-top: 1px solid #444;
+    padding-top: 20px;
+    font-size: 13px;
+}
+
+/* ෆෝන් සඳහා responsive මෝස්තර */
+@media (max-width: 768px) {
+    .hero-content h1 { font-size: 2.5rem; }
+    .welcome-text { font-size: 1.3rem !important; }
+}

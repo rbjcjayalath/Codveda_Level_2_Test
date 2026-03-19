@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Place Your Order - Janadhi Furniture</title>
+    <link rel="stylesheet" href="orderstyle.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">NEW JANADHI FURNITURE</div>
+        <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="bedroom.html">Bedroom</a></li>
+            <li><a href="bed.html">Bed</a></li>
+            <li><a href="mettress.html">mettress</a></li>
+            <li><a href="dressingtable.html">Dressing Table</a></li>
+            <li><a href="wardrobes.html">Wardrobes</a></li>
+            <li><a href="living.html">Living</a></li>
+            <li><a href="dining.html">Dining</a></li>
+        </ul>
+    </nav>
+
+    <div class="checkout-container">
+        <div class="checkout-card">
+            <div class="checkout-image">
+                <img id="selectedProductImg" src="placeholder.jpg" alt="Item Preview">
+                <div class="image-overlay">
+                    <h3 id="itemDisplayName">Premium Selection</h3>
+                </div>
+            </div>
+
+            <div class="checkout-form">
+                <h2 id="formTitle">Place Custom Order</h2>
+                <input type="hidden" id="editOrderId" value="">
+
+                <div class="input-group">
+                    <label>Item Description</label>
+                    <input type="text" id="itemName" placeholder="Ex: Teak Dining Table">
+                </div>
+                <div class="input-group">
+                    <label>Wood Type</label>
+                    <select id="woodType">
+                        <option>Teak</option>
+                        <option>Mahogany</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label>Notes (Color, Size etc.)</label>
+                    <textarea id="orderNotes" placeholder="Write your requirements..."></textarea>
+                </div>
+                <button class="confirm-btn" id="submitBtn" onclick="addOrder()">Confirm Order</button>
+                <div id="statusMsg"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="order-list-section">
+        <h3>Current Order List</h3>
+        <div id="displayOrders"></div>
+    </div>
+
+    <div id="imageModal" class="image-modal" onclick="closePreview()">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modalImage">
+        <div id="caption"></div>
+    </div>
+
+    <script src="orderscript.js"></script>
+</body>
+</html>
